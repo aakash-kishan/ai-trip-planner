@@ -4,7 +4,7 @@ import datetime
 from streamlit_chat import message  # pip install streamlit-chat
 import os
 
-BASE_URL = "http://localhost:8000"  # Backend endpoint
+BASE_URL = "https://ai-trip-planner-backend-ek2x.onrender.com"  # Backend endpoint
 
 # --- PAGE CONFIG ---
 st.set_page_config(
